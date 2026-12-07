@@ -18,7 +18,8 @@
 
   // Destaca no menu a seção que está na tela
   const links = [...nav.querySelectorAll('a')];
-  if ('IntersectionObserver' in window) {
+  // Só na página inicial (nas demais, o link atual já vem marcado no HTML)
+  if ('IntersectionObserver' in window && document.getElementById('projetos')) {
     const obs = new IntersectionObserver((entradas) => {
       entradas.forEach((en) => {
         if (!en.isIntersecting) return;
