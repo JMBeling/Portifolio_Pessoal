@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniTech Vocacional: estudo de caso | Jaine Beling</title>
+  <meta name="description" content="Estudo de caso do UniTech Vocacional, sistema de apoio à decisão vocacional em Tecnologia da Informação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Fira+Code:wght@300;400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="tema-azul">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html" aria-label="Jaine Beling, voltar à página inicial">Jaine Beling</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span aria-hidden="true"></span></button>
+      <nav id="menu" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html#projetos" aria-current="page">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="estudo">
+    <div class="container estudo-topo">
+      <p class="titulo"><span>Projetos</span> <small>Design</small></p>
+      <p class="selo">Estudo de caso</p>
+    </div>
+
+    <div class="container"><div class="banner"><img src="img/logo-unitech-grande.svg" width="443" height="183" alt="Logotipo UniTech Vocacional"></div></div>
+
+    <!-- INTRODUÇÃO -->
+    <section class="container estudo-bloco" aria-labelledby="t-intro">
+      <div class="estudo-texto">
+        <h1 id="t-intro">Sistema de apoio à decisão vocacional em tecnologia da informação</h1>
+        <p class="texto">Um projeto de iniciação científica, focado no desenvolvimento de um sistema interativo que ajuda estudantes a descobrir qual trajetória em TI combina com o seu perfil.</p>
+        <p class="texto">A área de Tecnologia da Informação cresce rápido, mas esse crescimento convive com altas taxas de evasão e escolhas equivocadas no ensino superior. Muitos estudantes chegam à graduação sem entender ao certo o que cada curso ensina e que caminhos ele abre.</p>
+        <nav class="indice" aria-label="Nesta página">
+          <ul>
+            <li><a href="#problema">Problema e objetivo</a></li>
+            <li><a href="#fluxo">Fluxo</a></li>
+            <li><a href="#documentacao">Documentação</a></li>
+            <li><a href="#prototipo">Protótipo</a></li>
+            <li><a href="#status">Próximos passos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <section id="problema" class="container estudo-bloco" aria-label="Problema e objetivo">
+      <div class="duas-col">
+        <div class="caixa-tema">
+          <h2>O problema</h2>
+          <ul class="lista">
+            <li><strong>A evasão:</strong> quem escolhe sem informação tem mais chance de se frustrar e abandonar o curso.</li>
+            <li><strong>A dificuldade de escolha:</strong> os cursos de TI têm nomes técnicos e parecidos, é difícil saber qual combina com o jeito de cada pessoa.</li>
+            <li><strong>A dificuldade de explicação:</strong> faltam materiais que mostrem, em linguagem simples, o que cada área faz no dia a dia e aonde cada curso leva no mercado de trabalho.</li>
+          </ul>
+        </div>
+        <div class="caixa-tema">
+          <h2>O objetivo</h2>
+          <p>Desenvolver um sistema interativo de apoio à decisão que oriente estudantes na identificação de trajetórias acadêmicas e profissionais em TI, de forma simples, acessível e eficaz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLUXO DE NAVEGAÇÃO -->
+    <section id="fluxo" class="container estudo-bloco" aria-labelledby="t-fluxo">
+      <div class="estudo-texto">
+        <h2 id="t-fluxo">Fluxo de navegação do usuário</h2>
+        <figure class="fig">
+          <img src="img/fluxo-nav.png" width="1120" height="754" alt="Diagrama do fluxo: página inicial, 14 perguntas (4 de estilo de vida e 10 comportamentais), tela de resultado com as opções baixar relatório, enviar por e-mail, voltar ao início e saiba mais">
+        </figure>
+        <p class="texto">Acessa o sistema e chega à página inicial. Escreve o nome e o e-mail e clica em Iniciar. Responde às 14 perguntas (4 sobre estilo de vida e 10 comportamentais), uma por tela. Em cada uma pode seguir para a próxima ou voltar. Na última pergunta, segue para a tela de resultado. No resultado, o caminho principal é baixar o relatório ou enviá-lo por e-mail. Também pode voltar ao início ou clicar em Saiba mais, que leva à página do curso indicado, fora do sistema.</p>
+      </div>
+    </section>
+
+    <!-- DOCUMENTAÇÃO -->
+    <section id="documentacao" class="container estudo-bloco" aria-labelledby="t-doc">
+      <div class="estudo-texto">
+        <h2 id="t-doc">Documentação</h2>
+        <p class="texto">Existem muitos testes vocacionais, mas escolher uma carreira já é um processo pesado por si só. Quando o teste usa termos técnicos ou tem uma navegação confusa, ele acrescenta mais uma barreira.</p>
+        <p class="texto">Por isso o UniTech Vocacional se apoia em princípios de Interação Humano-Computador (IHC): reduzir a carga cognitiva de quem responde e traduzir especialidades complexas da computação em situações do cotidiano.</p>
+        <p class="texto">Assim, a pessoa responde sobre o que ela faz e gosta de fazer, e não sobre conceitos que ainda não conhece.</p>
+        <div class="caixa-doc">
+          <h3>A lógica por trás: de 12 cursos a 6 famílias e 6 perfis</h3>
+          <p class="texto">Em vez de obrigar o estudante a escolher entre uma dúzia de nomes técnicos logo de início, o sistema agrupa os 12 cursos de tecnologia em 6 famílias com base em atitudes, afinidades e formas de resolver problemas. Cada família corresponde a um perfil comportamental e cognitivo (apoiado em referências como RIASEC, DISC e MBTI), reduzindo a confusão entre cursos parecidos e permitindo cruzar a família vencedora com os filtros iniciais para apontar a rota mais coerente.</p>
+          <p class="texto"><strong>Exemplo de perfil (Família 4, Segurança e Infraestrutura):</strong> reúne perfis atentos a riscos, estabilidade, redes, proteção de dados e prevenção de falhas. Em vez de olhar apenas para o nome do curso, o sistema identifica essa inclinação protetora e metódica e a cruza com as preferências de tempo e foco técnico do aluno para direcionar o curso adequado.</p>
+          <h3>O questionário: 4 perguntas de triagem e 10 comportamentais</h3>
+          <p class="texto">Dividir o questionário em 4 perguntas de triagem (estilo de vida) e 10 perguntas comportamentais equilibra precisão e leveza, evitando que o teste fique longo ou intimidador. As 4 iniciais funcionam como um funil prático para definir rotina e duração de estudo e foco em hardware ou software, enquanto as 10 perguntas comportamentais usam situações do cotidiano para captar como o estudante reage e decide naturalmente, sem exigir domínio prévio de jargões de TI.</p>
+          <p class="texto"><strong>Exemplo de triagem (pergunta 1):</strong> avalia se o aluno prefere uma formação mais longa e aprofundada (Bacharelado) ou mais direta e focada na prática para entrar logo no mercado (Tecnólogo).</p>
+          <p class="texto"><strong>Exemplo comportamental (pergunta 1, montar algo sem manual):</strong> observa se o estudante investiga a lógica peça por peça, busca um passo a passo rápido, organiza e separa por padrões ou assume a coordenação do grupo.</p>
+        </div>
+        <figure class="fig">
+          <img src="img/design-system-unitech.png" width="960" height="583" alt="Design system do UniTech Vocacional: cores azul marinho e amarelo, tipografia e componentes">
+          <figcaption>Design system do UniTech Vocacional</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROTÓTIPO -->
+    <section id="prototipo" class="container estudo-bloco" aria-labelledby="t-proto">
+      <div class="estudo-texto">
+        <h2 id="t-proto">Protótipo</h2>
+        <p class="texto">O protótipo de alta fidelidade adota uma identidade visual moderna e profissional, utilizando a paleta de cores da Uninter (azul marinho e amarelo) para transmitir confiança e energia. A interface foi estruturada seguindo princípios de acessibilidade e ergonomia digital, garantindo que a navegação seja clara, o tempo de resposta visual seja imediato e a carga cognitiva do estudante seja mínima durante todo o processo de descoberta do perfil profissional.</p>
+      </div>
+
+      <div class="tela">
+        <figure class="fig"><img src="img/tela-inicial.png" width="284" height="616" alt="Tela inicial com o logo da Uninter, o título UniTech Vocacional, campos de nome e e-mail e o botão Iniciar"></figure>
+        <div class="estudo-texto">
+          <h3>Tela de início</h3>
+          <p class="texto">A primeira interação do usuário com o aplicativo é uma tela de login minimalista e focada.</p>
+          <p class="texto">Nela, o estudante insere seu nome e e-mail em campos de entrada bem definidos, com um botão “INICIAR”.</p>
+          <p class="texto">Esta tela estabelece a identidade visual da marca, posicionando o logo da Uninter no topo e o título “UniTech Vocacional” em destaque, criando um ponto de entrada acolhedor e profissional para a jornada vocacional.</p>
+        </div>
+      </div>
+      <div class="tela tela--inv">
+        <figure class="fig"><img src="img/tela-de-pergunta1.png" width="284" height="616" alt="Pergunta de triagem com duas alternativas em caixas com seletor de rádio e barra de progresso no topo"></figure>
+        <div class="estudo-texto">
+          <h3>Tela de pergunta de triagem</h3>
+          <p class="texto">Esta tela exemplifica o início do questionário (Parte 1: Estilo de Vida).</p>
+          <p class="texto">O design utiliza um banner centralizado para apresentar a pergunta, separando-a visualmente do fundo azul.</p>
+          <p class="texto">As opções de resposta são apresentadas em duas caixas distintas com seletores de rádio, onde a alternativa “Quero algo mais direto ao ponto...” está selecionada.</p>
+          <p class="texto">A barra de progresso superior, com a marcação inicial em amarelo, informa ao usuário a sua posição na jornada, reforçando a transparência e o controle sobre o processo.</p>
+        </div>
+      </div>
+      <div class="tela">
+        <figure class="fig"><img src="img/tela-de-pergunta2.png" width="284" height="668" alt="Pergunta comportamental com quatro alternativas em cards e uma delas destacada em amarelo"></figure>
+        <div class="estudo-texto">
+          <h3>Tela de pergunta comportamental</h3>
+          <p class="texto">Representando a segunda etapa do teste (Parte 2: Comportamentais), esta tela segue a mesma consistência visual da anterior.</p>
+          <p class="texto">A pergunta é exibida no topo, e as quatro alternativas de resposta são apresentadas em cards individuais.</p>
+          <p class="texto">A opção selecionada (“Descobrir os segredos da mecânica...”) é destacada pelo seletor amarelo. A barra de progresso na parte superior mostra um avanço significativo, mantendo o usuário engajado e ciente de que está na sétima etapa de um total de quatorze.</p>
+        </div>
+      </div>
+      <div class="tela tela--inv">
+        <figure class="fig"><img src="img/tela-de-resultado.png" width="284" height="1314" alt="Tela de resultado com o Perfil Engenheiro do Código, qualidades e habilidades, curso indicado e botões Baixar, Voltar, Enviar por e-mail e Saiba mais"></figure>
+        <div class="estudo-texto">
+          <h3>Tela de resultado</h3>
+          <p class="texto">Esta é a tela mais rica em informações e o ponto culminante da jornada.</p>
+          <p class="texto">Ela apresenta o “Perfil Engenheiro do Código” em um card expansivo. O conteúdo é organizado em três seções claras: uma descrição detalhada do perfil, suas “Qualidades e Habilidades” listadas em bullets, e a indicação do “Curso indicado” (Bacharelado em Ciência da Computação), incluindo uma lista de profissões relacionadas.</p>
+          <p class="texto">A navegação é facilitada por três botões de ação na parte inferior (“BAIXAR”, “VOLTAR”, “ENVIAR POR EMAIL”) e um botão central “SAIBA MAIS”, garantindo uma UX completa e informativa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATUS E PRÓXIMOS PASSOS -->
+    <section id="status" class="container estudo-bloco" aria-labelledby="t-status">
+      <div class="estudo-texto">
+        <h2 id="t-status">Status e próximos passos</h2>
+        <p class="texto">Atualmente, o projeto encontra-se com a base conceitual, metodológica e visual consolidada, contando com a estrutura das 14 perguntas, a lógica de mapeamento dos perfis e cursos, o Design System, o fluxo de navegação e os protótipos de interface definidos.</p>
+        <p>Para a continuidade em 2027, os próximos passos serão:</p>
+        <ul class="lista">
+          <li><strong>Iniciação Científica:</strong> dar sequência ao projeto de iniciação científica, aprofundando a validação teórica e prática da proposta.</li>
+          <li><strong>Desenvolvimento do Sistema:</strong> avançar na implementação funcional da aplicação, integrando a lógica de pontuação, filtros e base de dados.</li>
+          <li><strong>Aprimoramento do Design:</strong> refinar continuamente a interface e a experiência do usuário com base em testes e feedbacks.</li>
+          <li><strong>Produção Científica:</strong> redigir artigos acadêmicos documentando os processos, achados e resultados obtidos com o projeto.</li>
+        </ul>
+        <br>
+        <h2>Apresentação científica</h2>
+        <br>
+        <ul class="resultados">
+          <div class="art-corpo">
+        <div class="art-midia">
+          <img src="img/jorn-grande.png" width="499" height="706" alt="Pôster do UniTech Vocacional, apresentado na III Jornada Científica UNINTER">
+        </div>
+        <div class="art-info">
+          <p class="texto">Pôster apresentado na III Jornada Científica UNINTER, realizada online de 9 a 11 de novembro de 2026, como parte do projeto de pesquisa “Soluções Inovadoras em Computação e Engenharia com Metodologia PBL”.</p>
+          <p class="texto"><strong>O projeto:</strong> o UniTech Vocacional é um sistema interativo que ajuda estudantes a descobrir qual trajetória em TI combina com o seu perfil, com o objetivo de reduzir a evasão e as escolhas equivocadas no ensino superior.</p>
+          <p class="texto"><strong>Meu papel:</strong> autora principal, responsável pela pesquisa e pela estruturação conceitual e visual do sistema: mapeamento de 12 cursos em 6 famílias, definição de 6 perfis de usuário, questionário de 14 perguntas, design system e protótipo de alta fidelidade no Figma.</p>
+          <p class="texto"><strong>Autores:</strong> Jaine Mazuim Beling, Ederson Cichaczewski e Diógenes Cogo Furlan (orientadores).</p>
+          <figure class="certificado">
+            <img src="img/certificado-jorn.png" width="373" height="260" alt="Certificado de apresentação de pôster na III Jornada Científica UNINTER">
+            <figcaption>Certificado de apresentação</figcaption>
+          </figure>
+          <div class="art-acoes">
+            <a class="btn" href="https://drive.google.com/file/d/1-1s99LOXd3BOGDn6sopzMGG6RvKrhFFn/view?usp=sharing" aria-label="Ler o artigo: Sistema de apoio à decisão vocacional em TI">Ler o artigo</a>
+            <a class="btn" href="projeto-unitech-vocacional.html" aria-label="Ver o projeto UniTech Vocacional">Ver o projeto</a>
+          </div>
+        </div>
+      </div>
+        </ul>
+        <p><a class="btn" href="index.html#projetos">Voltar para projetos</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container rodape">
+      <div>
+        <p class="logo logo-grande">Jaine Beling</p>
+        <p class="direitos">Todos os direitos reservados · <span id="ano"></span></p>
+      </div>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <p><a href="mailto:jaine.beling@gmail.com">jaine.beling@gmail.com</a></p>
+        <ul class="redes">
+          <li><a href="https://www.linkedin.com/in/jaine-beling/" rel="noopener" target="_blank">LinkedIn<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.figma.com/@jmbeling" rel="noopener" target="_blank">Figma<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.behance.net/jainembeling/projects" rel="noopener" target="_blank">Behance<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.instagram.com/jm_beling/" rel="noopener" target="_blank">Instagram<span class="sr"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

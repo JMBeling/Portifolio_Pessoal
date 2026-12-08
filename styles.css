@@ -35,7 +35,7 @@ section.container { margin-top: clamp(2.5rem, 7vw, 5rem); }
 .logo { font: 600 1.5rem var(--fonte-texto); font-family: 'Dancing Script', cursive; text-decoration: none; }
 .nav ul { display: flex; gap: 2rem; }
 .nav a { font: 500 1rem var(--fonte-titulo); text-transform: uppercase; text-decoration: none; padding: .5rem 0; border-bottom: 2px solid transparent; }
-.nav a:hover, .nav a[aria-current="true"] { border-bottom-color: #fff; }
+.nav a:hover, .nav a[aria-current] { border-bottom-color: #fff; }
 .menu-toggle { display: none; background: none; border: 0; width: 48px; height: 48px; cursor: pointer; color: #fff; }
 .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 24px; height: 2px; background: currentColor; margin: auto; position: relative; }
 .menu-toggle span::before, .menu-toggle span::after { content: ""; position: absolute; left: 0; }
@@ -114,7 +114,6 @@ section.container { margin-top: clamp(2.5rem, 7vw, 5rem); }
   .projeto { min-height: 0; }
 }
 
-
 /* ===== Página de artigos ===== */
 .pagina-titulo { margin-top: clamp(2rem, 6vw, 3.5rem); margin-bottom: 1.5rem; }
 .art { margin-top: 2rem; }
@@ -136,3 +135,76 @@ section.container { margin-top: clamp(2.5rem, 7vw, 5rem); }
   .art-corpo { grid-template-columns: minmax(280px, 499px) 1fr; gap: 3rem; }
   .art-corpo--video { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
 }
+
+/* ===== Estudos de caso (usa a cor do projeto em --tema) ===== */
+.tema-verde { --tema: #2F7D6B; }
+.estudo-topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .5rem 1rem; margin-top: clamp(2rem, 6vw, 3.5rem); }
+.estudo-topo .titulo { margin: 0; }
+.selo { font: 500 1.125rem var(--fonte-titulo); color: var(--marinho); text-transform: uppercase; }
+.banner { display: grid; place-items: center; margin-top: 1.5rem; padding: clamp(2rem, 8vw, 5rem) 1rem; background: var(--tema); color: #fff; border-radius: var(--raio); text-align: center; }
+.banner img { width: min(100%, 600px); height: auto; }
+.estudo-bloco { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.estudo h1, .estudo h2 { font: 700 clamp(1.375rem, 3.4vw, 2rem)/1.3 var(--fonte-titulo); color: var(--tema); text-transform: uppercase; text-align: center; overflow-wrap: anywhere; }
+.estudo h2 { margin-bottom: 1.25rem; }
+.estudo-texto { max-width: 960px; margin-inline: auto; display: grid; gap: 1rem; }
+.estudo-texto h1, .estudo-texto h2 { margin-bottom: 0; }
+.indice ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.5rem; }
+.indice a { display: inline-block; padding: .5rem 0; color: var(--marinho); font-weight: 500; }
+.lista { list-style: disc; padding-left: 1.25rem; display: grid; gap: .75rem; }
+.duas-col { display: grid; gap: 2rem; align-items: start; }
+.caixa-tema { background: var(--tema); color: #fff; border-radius: var(--raio); padding: clamp(1.25rem, 4vw, 2rem); display: grid; gap: 1rem; }
+.caixa-tema h2 { color: #fff; text-align: left; margin: 0; font-size: 1.25rem; }
+.col-problema h2 { text-align: left; font-size: 1.25rem; }
+.duo { display: grid; gap: 1.5rem; align-items: center; margin-top: 2rem; }
+.fig { margin: 2rem 0 0; }
+.duo .fig { margin: 0; }
+.fig img, .logos img { width: 100%; height: auto; background: #fff; border: 1px solid var(--tema); border-radius: 6px; }
+.logos { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.logos img { width: auto; max-width: 100%; }
+.resultados { display: grid; gap: 1rem; margin-top: .5rem; }
+.res { background: var(--painel); border: 1px solid var(--tema); border-radius: var(--raio); padding: 1.25rem; display: grid; gap: .75rem; justify-items: start; }
+.res h3 { font: 700 1rem/1.4 var(--fonte-titulo); color: var(--tema); text-transform: uppercase; }
+@media (min-width: 768px) {
+  .duas-col, .duo { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+}
+
+/* ===== UniTech Vocacional (azul marinho Uninter + amarelo) ===== */
+.tema-azul { --tema: #0B2A66; }
+.tema-azul .caixa-tema { border-bottom: 4px solid #F2B705; }
+.caixa-doc { background: var(--painel); border: 1px solid var(--tema); border-radius: var(--raio); padding: clamp(1.25rem, 4vw, 2rem); display: grid; gap: 1rem; }
+.caixa-doc h3, .tela h3 { font: 700 1.125rem/1.4 var(--fonte-titulo); color: var(--tema); text-transform: uppercase; }
+.fig figcaption { font-size: .9375rem; margin-top: .5rem; text-align: center; }
+.tela { display: grid; gap: 1.5rem; align-items: start; margin-top: 2.5rem; }
+.tela .fig { margin: 0; justify-self: center; width: 100%; max-width: 284px; }
+@media (min-width: 768px) {
+  .tela { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .tela--inv .fig { order: 2; }
+}
+
+/* ===== Tá chovendo aí? (marrom) ===== */
+.tema-marrom { --tema: #8B5A2B; }
+.tema-marrom .selo { color: var(--tema); }
+.estudo .sub { font: 700 1.125rem/1.4 var(--fonte-titulo); color: var(--tema); text-transform: uppercase; text-align: left; border-bottom: 2px solid var(--tema); padding-bottom: .25rem; margin: 0 0 .75rem; }
+.duracao { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; border-bottom: 2px solid var(--tema); padding-bottom: .5rem; font: 500 1.125rem var(--fonte-titulo); }
+.duracao span { color: var(--tema); text-transform: uppercase; font-weight: 700; }
+.lista .lista { margin-top: .5rem; list-style: circle; }
+.dores { margin: 0; }
+.dores div { display: grid; gap: .25rem 2rem; padding: 1rem 0; border-bottom: 1px dashed var(--tema); }
+.dores div:last-child { border-bottom: 0; }
+.dores dt { font: 700 1rem/1.4 var(--fonte-titulo); }
+.dores dd { margin: 0; }
+.persona { display: grid; gap: 2rem; }
+.persona-esq, .persona-dir { display: grid; gap: .75rem; align-content: start; }
+.persona-dir { gap: 1.5rem; }
+.persona figure { margin: 0; }
+.persona img { width: 100%; max-width: 249px; aspect-ratio: 249 / 315; object-fit: cover; border-radius: var(--raio); background: var(--fundo); }
+.persona figcaption, .meta-persona { font-size: .875rem; }
+.persona .nome { font: 500 1.25rem var(--fonte-titulo); }
+.persona blockquote { margin: .75rem 0 0; font-style: italic; }
+.tabela-rolagem { overflow-x: auto; }
+.jornada { border-collapse: collapse; min-width: 900px; width: 100%; }
+.jornada th, .jornada td { border: 1px solid var(--tema); padding: .75rem; text-align: center; vertical-align: middle; font-size: .9375rem; }
+.jornada th { background: var(--painel); color: var(--tema); font: 700 .9375rem/1.3 var(--fonte-titulo); text-transform: uppercase; }
+.jornada tbody th { position: sticky; left: 0; }
+@media (min-width: 768px) { .dores div { grid-template-columns: 240px 1fr; } }
+@media (min-width: 900px) { .persona { grid-template-columns: 249px 1fr; gap: 3rem; } }

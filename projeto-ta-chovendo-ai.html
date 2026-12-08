@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tá chovendo aí?: estudo de caso | Jaine Beling</title>
+  <meta name="description" content="Estudo de caso da plataforma colaborativa para rastreamento de chuva, projeto da Certificação Google UX Design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Fira+Code:wght@300;400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="tema-marrom">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html" aria-label="Jaine Beling, voltar à página inicial">Jaine Beling</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span aria-hidden="true"></span></button>
+      <nav id="menu" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html#projetos" aria-current="page">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="estudo">
+    <div class="container estudo-topo">
+      <p class="titulo"><span>Projetos</span> <small>Design</small></p>
+      <p class="selo">Estudo de caso</p>
+    </div>
+
+    <!-- INTRODUÇÃO -->
+    <section class="container estudo-bloco" aria-labelledby="t-intro">
+      <div class="estudo-texto">
+        <h1 id="t-intro">Plataforma colaborativa para rastreamento de chuva</h1>
+        <p class="texto">Um projeto pessoal feito como parte da Certificação do Google em Design UX, uma plataforma digital (mobile e web) para centralização colaborativa de dados pluviométricos e alertas climáticos no interior. Seu objetivo é conectar moradores e produtores rurais de regiões distantes, transformando medições isoladas de pluviômetros manuais em um histórico preciso e comunitário do microclima local.</p>
+        <p class="duracao"><span>Duração do projeto:</span> <strong>Agosto 2026 – atualmente</strong></p>
+        <div>
+          <h2 class="sub">Meu papel</h2>
+          <ul class="lista">
+            <li><strong>Product Designer &amp; Systems Analyst (End-to-End).</strong></li>
+            <li>Atuação autônoma em todas as etapas do ciclo de desenvolvimento do produto, guiada pela metodologia de Design Thinking do Google UX.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="sub">O problema</h2>
+          <ul class="lista">
+            <li>Aplicativos de clima tradicionais focam em grandes metrópoles e falham em prever o tempo em zonas rurais extensas (como os 3.736 km² de Cachoeira do Sul – RS).</li>
+            <li>Os dados diários coletados pelos moradores em pluviômetros manuais são anotados em cadernos ou calendários de papel e acabam se perdendo, prejudicando o planejamento agrícola e a resposta a eventos climáticos extremos.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="sub">O objetivo</h2>
+          <ul class="lista">
+            <li>Desenvolver uma interface inclusiva, intuitiva e funcional em ambientes com conexão instável, permitindo que usuários com baixo letramento digital consigam:
+              <ul class="lista">
+                <li>Registrar os milímetros de chuva facilmente.</li>
+                <li>Consultar gráficos e médias históricas automáticas.</li>
+                <li>Visualizar medições da vizinhança e emitir/receber alertas comunitários de tempestades ou granizo.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <nav class="indice" aria-label="Nesta página">
+          <ul>
+            <li><a href="#pesquisa">Pesquisa</a></li>
+            <li><a href="#persona">Persona</a></li>
+            <li><a href="#jornada">Jornada</a></li>
+            <li><a href="#status">Próximos passos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- PESQUISA DE USUÁRIO -->
+    <section id="pesquisa" class="container estudo-bloco" aria-labelledby="t-pesq">
+      <div class="panel">
+        <h2 id="t-pesq">Pesquisa de usuário</h2>
+        <div class="estudo-texto">
+          <p class="texto">Realizei entrevistas qualitativas e observação de campo com moradores e produtores rurais do interior de Cachoeira do Sul (RS) para mapear como é realizado o controle e a medição de chuvas e eventos climáticos em suas propriedades.</p>
+          <p class="texto">Como moradora da região, vivencio de perto como a falta de precisão meteorológica e a ausência de histórico de dados locais afetam a comunidade. Em uma região historicamente impactada por eventos climáticos extremos e pelos efeitos do El Niño, a perda de dados pluviométricos gera prejuízos diretos na gestão agrícola, tanto para o pequeno produtor quanto para a macroagronomia local.</p>
+          <h3 class="sub">Dores do usuário</h3>
+          <dl class="dores">
+            <div><dt>Dependência de métodos analógicos</dt><dd class="texto">A medição manual com pluviômetro é comum, mas os dados são registrados em cadernos ou calendários de papel. Sem a centralização, acumular históricos ou calcular médias mensais exige esforço manual e gera perda constante de informação.</dd></div>
+            <div><dt>Rede de apoio descentralizada</dt><dd class="texto">A comunicação sobre volume de chuva e estragos locais acontece de forma fragmentada, via conversa, rádio, WhatsApp e Facebook. Sem uma fonte centralizada de consulta em tempo real para a vizinhança.</dd></div>
+            <div><dt>Alta complexidade nos apps atuais</dt><dd class="texto">Aplicativos de clima tradicionais focam em grandes centros urbanos e erram o microclima do interior. Ferramentas mais avançadas (como o Windy) são vistas como difíceis e pouco acessíveis para o perfil dos moradores.</dd></div>
+            <div><dt>Valor para a gestão agrícola</dt><dd class="texto">Produtores reconhecem o impacto financeiro da chuva no cultivo e chegam a distribuir pluviômetros pela região para monitorar a variação espacial do volume d’água.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONA -->
+    <section id="persona" class="container estudo-bloco" aria-labelledby="t-persona">
+      <div class="panel">
+        <h2 id="t-persona">Persona</h2>
+        <div class="persona">
+          <div class="persona-esq">
+            <figure>
+              <img src="img/persona.png" width="249" height="315" alt="Imagem ilustrativa de Antônio, homem idoso sorridente, de chapéu, em uma propriedade rural">
+              <figcaption>Imagem ilustrativa</figcaption>
+            </figure>
+            <h3 class="nome">Antônio, 60 anos</h3>
+            <p class="meta-persona">Pequeno produtor rural / agricultor · Cachoeira do Sul (RS)</p>
+            <p><strong>Educação:</strong> Fundamental incompleto</p>
+            <p><strong>Comportamento digital:</strong> usa o WhatsApp para se comunicar com grupos de vizinhos e com a comunidade. Assiste TV e escuta o rádio local para saber as notícias da cidade.</p>
+            <blockquote>“Eu olho o medidor sempre que chove, mas se não anotar no meu caderno, não lembro o que choveu no mês passado. No celular tem o que choveu na cidade, mas aqui no interior só pelo caderno.”</blockquote>
+          </div>
+          <div class="persona-dir">
+            <div>
+              <h3 class="sub">Declaração do problema</h3>
+              <p class="texto">Seu Antônio é um pequeno produtor rural de Cachoeira do Sul (RS) que precisa de uma forma simples e centralizada de registrar e consultar os milímetros de chuva da sua região, porque previsões meteorológicas tradicionais falham em capturar os microclimas locais, e as suas anotações em cadernos de papel acabam se perdendo ao longo do tempo.</p>
+            </div>
+            <div>
+              <h3 class="sub">Objetivos</h3>
+              <ul class="lista">
+                <li><strong>Histórico simples:</strong> ter um registro fácil da quantidade de chuva (em mm) para comparar com os meses/anos anteriores.</li>
+                <li><strong>Alertas comunitários:</strong> saber com antecedência se há risco de temporais de granizo vindo na direção da sua propriedade.</li>
+                <li><strong>Navegação intuitiva:</strong> conseguir usar o aplicativo sem precisar da ajuda dos filhos e sem gastar muito pacote de dados (internet móvel oscilante).</li>
+                <li><strong>Dados locais:</strong> saber se choveu nos vizinhos ou nos distritos mais distantes da cidade (dada a extensão de 3.736 km²).</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="sub">Frustrações</h3>
+              <ul class="lista">
+                <li><strong>Perdas de histórico:</strong> já perdeu cadernos antigos de anotações e não tem controle dos dados armazenados.</li>
+                <li><strong>Previsões imprecisas:</strong> previsões do tempo padrão mostram dados genéricos para a cidade de Cachoeira do Sul, errando feio o microclima do seu distrito.</li>
+                <li><strong>Sinal oscilante:</strong> não consegue usar aplicativos que exigem conexão rápida constante quando está no meio da propriedade.</li>
+                <li><strong>Interfaces complexas:</strong> dificuldade ao usar aplicativos de previsão do tempo com interfaces complexas, repletas de termos técnicos e gráficos difíceis de interpretar.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPA DA JORNADA -->
+    <section id="jornada" class="container estudo-bloco" aria-labelledby="t-jornada">
+      <div class="panel">
+        <h2 id="t-jornada">Mapa da jornada do usuário</h2>
+        <div class="tabela-rolagem" role="region" aria-label="Mapa da jornada do usuário (em telas pequenas, role a tabela para o lado)" tabindex="0">
+          <table class="jornada">
+            <caption class="sr">Etapas da jornada de Antônio, com ações, experiência emocional, pontos de dor e oportunidades de design</caption>
+            <thead>
+              <tr><th scope="col">Etapas da jornada</th><th scope="col">1. Verificação</th><th scope="col">2. Registro manual</th><th scope="col">3. Consulta de histórico</th><th scope="col">4. Checagem do tempo</th><th scope="col">5. Troca com vizinhos</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ações do usuário</th>
+                <td>Vai até o pluviômetro manual após a chuva.</td>
+                <td>Procura a caneta e o caderno na cozinha para anotar os mm.</td>
+                <td>Tenta lembrar ou calcular manualmente quanto choveu no mês passado para comparar o plantio.</td>
+                <td>Abre o aplicativo padrão do celular para ver a previsão do dia.</td>
+                <td>Manda áudio no grupo do WhatsApp perguntando se choveu em outras regiões da cidade.</td></tr>
+              <tr><th scope="row">Experiência emocional</th>
+                <td>Neutro</td>
+                <td>Frustrado (se não achar a caneta ou esquecer de anotar)</td>
+                <td>Estressado (folhas rasgadas, mofo ou dados perdidos)</td>
+                <td>Irritado (o app diz que não vai chover, mas está chovendo)</td>
+                <td>Neutro (espera alguém responder)</td></tr>
+              <tr><th scope="row">Pontos de dor</th>
+                <td>Faz a leitura visual no copo do medidor.</td>
+                <td>Processo 100% manual, dependendo da memória imediata.</td>
+                <td>Informações isoladas, sem cálculos automáticos ou médias.</td>
+                <td>Previsões macro/urbanas que erram o microclima rural.</td>
+                <td>Informações espalhadas, sem mapa ou dados centralizados.</td></tr>
+              <tr><th scope="row">Oportunidades de design</th>
+                <td>Interface intuitiva para facilitar a digitação imediata.</td>
+                <td>Salvar rapidamente, com alerta lembrete e funcionamento offline.</td>
+                <td>Gráficos automáticos de médias mensais e anuais no app.</td>
+                <td>Previsão colaborativa hiper-local baseada nos dados dos próprios moradores e vizinhos.</td>
+                <td>Feed comunitário para consultar os mm informados pela vizinhança.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATUS E PRÓXIMOS PASSOS -->
+    <section id="status" class="container estudo-bloco" aria-labelledby="t-status">
+      <div class="estudo-texto">
+        <h2 id="t-status">Status e próximos passos</h2>
+        <p class="texto">Atualmente, o projeto encontra-se com a base conceitual e metodológica, contando com a definição de problema, objetivos, pesquisa de usuário, persona e jornada do usuário.</p>
+        <p>Para a continuidade em 2027, os próximos passos serão:</p>
+        <ul class="lista">
+          <li>Desenvolvimento do fluxo de navegação</li>
+          <li>Desenvolvimento de wireframes e protótipos</li>
+        </ul>
+        <p><a class="btn" href="index.html#projetos">Voltar para projetos</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container rodape">
+      <div>
+        <p class="logo logo-grande">Jaine Beling</p>
+        <p class="direitos">Todos os direitos reservados · <span id="ano"></span></p>
+      </div>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <p><a href="mailto:jaine.beling@gmail.com">jaine.beling@gmail.com</a></p>
+        <ul class="redes">
+          <li><a href="https://www.linkedin.com/in/jaine-beling/" rel="noopener" target="_blank">LinkedIn<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.figma.com/@jmbeling" rel="noopener" target="_blank">Figma<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.behance.net/jainembeling/projects" rel="noopener" target="_blank">Behance<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.instagram.com/jm_beling/" rel="noopener" target="_blank">Instagram<span class="sr"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

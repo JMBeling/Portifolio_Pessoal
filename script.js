@@ -31,6 +31,13 @@
     document.querySelectorAll('main section[id]').forEach((s) => obs.observe(s));
   }
 
+  // Botões "Ler o artigo" da home -> página de artigos.
+  // Garante o link mesmo que o index.html ainda esteja com href="#" (ordem dos cartões: SOEA, CoBICET, Jornada).
+  const destinos = ['artigo-soea', 'artigo-cobicet', 'artigo-jornada'];
+  document.querySelectorAll('#artigos .artigo a.btn').forEach((a, i) => {
+    if (destinos[i]) a.setAttribute('href', 'artigos.html#' + destinos[i]);
+  });
+
   // Ano atual no rodapé
   document.getElementById('ano').textContent = new Date().getFullYear();
 })();

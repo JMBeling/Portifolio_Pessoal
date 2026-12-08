@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rastrea Pets: estudo de caso | Jaine Beling</title>
+  <meta name="description" content="Estudo de caso do Rastrea Pets, plataforma para o mapeamento de zoonoses em animais domésticos de companhia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Fira+Code:wght@300;400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="tema-verde">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html" aria-label="Jaine Beling, voltar à página inicial">Jaine Beling</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span aria-hidden="true"></span></button>
+      <nav id="menu" class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html#projetos" aria-current="page">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="estudo">
+    <div class="container estudo-topo">
+      <p class="titulo"><span>Projetos</span> <small>Design</small></p>
+      <p class="selo">Estudo de caso</p>
+    </div>
+
+    <div class="container"><div class="banner"><img src="img/rastrea-logo-banner.png" width="600" height="333" alt="Logotipo Rastrea Pets"></div></div>
+
+    <!-- INTRODUÇÃO -->
+    <section class="container estudo-bloco" aria-labelledby="t-intro">
+      <div class="estudo-texto">
+        <h1 id="t-intro">Plataforma para o mapeamento de zoonoses em animais domésticos de companhia</h1>
+        <p class="texto">Um projeto de iniciação científica, focado no desenvolvimento de uma plataforma para realizar o rastreamento e o mapeamento de casos ativos de zoonoses, a fim de controlar surtos, epidemias e pandemias de doenças em cães e gatos. Fiquei responsável por desenvolver o design de uma interface digital acessível e funcional.</p>
+        <p class="texto"><strong>Minha atuação no projeto:</strong> UX/UI Designer, Brand Designer e Escrita e Pesquisa Científica.</p>
+        <p class="texto"><strong>Ferramentas utilizadas:</strong> Figma (desenvolvimento do design), Canva (logotipo), Drive (escrita colaborativa), Google Meet (reuniões).</p>
+        <nav class="indice" aria-label="Nesta página">
+          <ul>
+            <li><a href="#problema">Problema</a></li>
+            <li><a href="#branding">Branding e design system</a></li>
+            <li><a href="#prototipo">Protótipo</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+            <li><a href="#aprendizados">Aprendizados</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- IDENTIFICAÇÃO DO PROBLEMA -->
+    <section id="problema" class="container estudo-bloco" aria-label="Identificação do problema">
+      <div class="duas-col">
+        <div class="caixa-tema">
+          <h2>Por que esse projeto precisava existir</h2>
+          <p>As zoonoses são um grande desafio de saúde pública, muitas vezes subnotificadas e pouco compreendidas.</p>
+          <p>Faltava uma ferramenta digital acessível que conectasse população, veterinários e autoridades de saúde.</p>
+          <p>A proposta nasceu para melhorar a vigilância epidemiológica e incentivar a prevenção por meio da informação.</p>
+        </div>
+        <div class="col-problema">
+          <h2>Problema identificado pela pesquisa</h2>
+          <ul class="lista">
+            <li><strong>Falta de integração de dados:</strong> inexistência de um sistema unificado para rastrear casos em tempo real.</li>
+            <li><strong>Desinformação:</strong> tanto a população quanto profissionais apresentavam baixo conhecimento sobre doenças de notificação obrigatória.</li>
+            <li><strong>Tomada de decisão lenta:</strong> ausência de dados consolidados dificultava respostas rápidas a surtos e políticas preventivas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANDING E DESIGN SYSTEM -->
+    <section id="branding" class="container estudo-bloco" aria-labelledby="t-brand">
+      <h2 id="t-brand">Branding &amp; Design System</h2>
+      <div class="duo">
+        <div class="estudo-texto">
+          <p class="texto">Começamos com pesquisas para criação da paleta de cores, pesquisando imagens que remetem a animais e veterinários.</p>
+          <p class="texto">Com uma base de ideias para cores, começamos a pesquisar referências para o logotipo. Queríamos algo que representasse os animais ao mesmo tempo que mostrasse algo relacionado a rastreamento.</p>
+        </div>
+        <figure class="fig"><img src="img/rastrea-ref-cores.png" width="460" height="372" alt="Painel de referências de imagens usadas para definir a paleta de cores"></figure>
+      </div>
+      <div class="duo">
+        <figure class="fig"><img src="img/rastrea-ref-logo.png" width="460" height="315" alt="Painel de referências para o logotipo"></figure>
+        <p class="texto">Após diversas pesquisas e reuniões de alinhamento, desenvolvi o Design System completo e detalhado. Meu foco era ser bem descritivo e de fácil entendimento, para uso não apenas de design como também de desenvolvedores, detalhando onde usar as tipografias e já realizando os testes de acessibilidade na paleta de cores.</p>
+      </div>
+      <figure class="fig"><img src="img/rastrea-design-system.png" width="960" height="557" alt="Design system do Rastrea Pets: cores, tipografia e componentes"></figure>
+      <div class="duo">
+        <p class="texto">Utilizando as cores e princípios do Design System, e seguindo as ideias de referência, desenvolvi o nome da plataforma, Rastrea Pets, e o logotipo: uma versão quadrada, para uso em redes sociais e banners, e uma versão horizontal, para o menu inicial da plataforma.</p>
+        <div class="logos">
+          <img src="img/rastrea-logo-quadrado.png" width="180" height="180" alt="Logotipo Rastrea Pets, versão quadrada">
+          <img src="img/rastrea-logo-horizontal.png" width="260" height="180" alt="Logotipo Rastrea Pets, versão horizontal">
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTÓTIPO NAVEGÁVEL -->
+    <section id="prototipo" class="container estudo-bloco" aria-labelledby="t-proto">
+      <div class="estudo-texto">
+        <h2 id="t-proto">Protótipo navegável</h2>
+        <p class="texto">O protótipo navegável foi desenvolvido no Figma, seguindo o design system e priorizando acessibilidade e usabilidade. São 8 telas: inicial, zoonoses, cadastro pessoal, login, perfil pessoal, cadastro de animais, sobre e apresentação dos veterinários.</p>
+        <p><strong>Principais funcionalidades previstas:</strong></p>
+        <ul class="lista">
+          <li>Cadastro de veterinários</li>
+          <li>Mapa interativo em tempo real para monitorar a incidência de zoonoses</li>
+          <li>Notificações por SMS e e-mail</li>
+          <li>Relatórios detalhados, com gráficos e estatísticas</li>
+        </ul>
+        <figure class="fig">
+          <img src="img/rastrea-prototipo.png" width="960" height="3239" alt="Telas do protótipo: início com boas-vindas, mapa de rastreamento de casos e relatórios com gráficos">
+        </figure>
+        <p class="texto">Você pode acessar o projeto completo diretamente no Figma e navegar por ele, pelo botão abaixo:</p>
+        <p>
+          <a class="btn" href="https://www.figma.com/design/ZiF6fX5lSKDY51NSNBkvBJ/PROJETO?node-id=0-1&t=ETGw7Niy9QqFaQNU-1" target="_blank" rel="noopener">Ver protótipo navegável<span class="sr"> (abre em nova aba)</span></a></p>
+      </div>
+    </section>
+
+    <!-- RESULTADOS (os detalhes completos ficam na página Artigos) -->
+    <section id="resultados" class="container estudo-bloco" aria-labelledby="t-res">
+       <!-- ARTIGO 3 · IX Simpósio de Engenharias e Tecnologia: Robôs (2024) -->
+    <article id="artigo-simposio" class="panel container art" aria-labelledby="t-simposio">
+      <header class="art-topo">
+        <p class="evento">IX Simpósio de Engenharias e Tecnologia: Robôs · 2024</p>
+        <h2 id="t-simposio">Plataforma para o mapeamento de zoonoses</h2>
+      </header>
+      <div class="art-corpo art-corpo--video">
+        <figure class="art-midia">
+          <iframe class="video" src="https://www.youtube.com/live/81lujqUtMKY?si=0nmdomBwnSnqHt7W&t=6667" title="Apresentação do design do website no IX Simpósio de Engenharias e Tecnologia: Robôs" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption><a href="https://www.youtube.com/live/81lujqUtMKY?si=0nmdomBwnSnqHt7W&t=6667" target="_blank" rel="noopener">Assistir no YouTube<span class="sr"> (abre em nova aba)</span></a> · minha apresentação começa em 1h51min</figcaption>
+        </figure>
+        <div class="art-info">
+          <p class="texto">Apresentação realizada online em 21 de novembro de 2024, durante o IX Simpósio de Engenharias e Tecnologia: Robôs.</p>
+          <p class="texto"><strong>O que apresentei:</strong> o design do website do projeto, com as decisões de interface e o design system que o sustenta.</p>
+          <p class="texto"><strong>O projeto:</strong> um sistema web para rastrear e mapear zoonoses (doenças transmissíveis entre animais e pessoas) em animais domésticos de companhia. Veterinários cadastrados na plataforma avaliam os animais e registram casos de doenças infecciosas ativas, o que permite mapear a ocorrência das doenças e apoiar a contenção sanitária.</p>
+          <p class="texto"><strong>Autores:</strong> Gabriella Gaviano, Jaine Mazuim Beling e Ederson Cichaczewski.</p>
+          <div class="art-acoes">
+            <a class="btn" href="projeto-rastrea-pets.html" aria-label="Ver o projeto Rastrea Pets">Ver o projeto</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTIGO 2 · CONTECC (2024) -->
+    <article id="artigo-soea" class="panel container art" aria-labelledby="t-soea">
+      <header class="art-topo">
+        <p class="evento">CONTECC · 2024</p>
+        <h2 id="t-soea">Website para rastreamento e mapeamento de zoonoses em animais domésticos de companhia</h2>
+      </header>
+      <div class="art-corpo">
+        <div class="art-midia">
+          <img src="img/poster-contecc.png" width="499" height="665" alt="Pôster do artigo sobre rastreamento de zoonoses, apresentado na 79ª SOEA">
+        </div>
+        <div class="art-info">
+          <p class="texto">Artigo publicado nos anais do Congresso Técnico Científico da Engenharia e da Agronomia, durante a 79ª SOEA, realizada de 7 a 10 de outubro de 2024, em Salvador (BA). O trabalho também foi apresentado em formato de pôster no evento presencial.</p>
+          <p class="texto"><strong>O projeto:</strong> um sistema web para rastrear e mapear zoonoses (doenças transmissíveis entre animais e pessoas) em animais domésticos de companhia. Veterinários cadastrados na plataforma avaliam os animais e registram casos de doenças infecciosas ativas, o que permite mapear a ocorrência das doenças e apoiar a contenção sanitária.</p>
+          <p class="texto"><strong>Meu papel:</strong> além da pesquisa e da escrita do artigo, fui responsável pelo design do website e pela criação do design system do projeto.</p>
+          <p class="texto"><strong>Autores:</strong> Gabriella Gaviano, Jaine Mazuim Beling, Daniela Miyuki Kanayama e Ederson Cichaczewski.</p>
+          <figure class="certificado">
+            <img src="img/certificado-contecc.png" width="299" height="200" alt="Certificado de participação na 79ª SOEA">
+            <figcaption>Certificado do evento</figcaption>
+          </figure>
+          <div class="art-acoes">
+            <a class="btn" href="https://drive.google.com/file/d/1Clh1rut9btl1tcsZCbIknd5oObMRdrZd/view?usp=sharing" aria-label="Ler o artigo da CONTECC">Ler o artigo</a>
+            <a class="btn" href="projeto-rastrea-pets.html" aria-label="Ver o projeto Rastrea Pets">Ver o projeto</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTIGO 1 · V CoBICET (2024) -->
+    <article id="artigo-cobicet" class="panel container art" aria-labelledby="t-cobicet">
+      <header class="art-topo">
+        <p class="evento">V CoBICET · 2024</p>
+        <h2 id="t-cobicet">Website para rastreamento e mapeamento de zoonoses em animais domésticos de companhia</h2>
+      </header>
+      <div class="art-corpo">
+        <div class="art-midia">
+          <img src="img/poster-cobicet.png" width="499" height="665" alt="Primeira página do resumo publicado nos anais do V CoBICET">
+        </div>
+        <div class="art-info">
+          <p class="texto">Resumo simples publicado nos anais do V Congresso Brasileiro Interdisciplinar em Ciência e Tecnologia (V CoBICET), realizado online de 26 a 30 de agosto de 2024, na área temática de Engenharias.</p>
+          <p class="texto"><strong>O projeto:</strong> um sistema web para rastrear e mapear zoonoses (doenças transmissíveis entre animais e pessoas) em animais domésticos de companhia. Veterinários cadastrados na plataforma avaliam os animais e registram casos de doenças infecciosas ativas, o que permite mapear a ocorrência das doenças e apoiar a contenção sanitária.</p>
+          <p class="texto"><strong>Meu papel:</strong> pesquisa e escrita do resumo, além do design do website e do design system do projeto.</p>
+          <p class="texto"><strong>Autores:</strong> Gabriella Gaviano, Jaine Mazuim Beling, Daniela Miyuki Kanayama e Ederson Cichaczewski.</p>
+          <figure class="certificado">
+            <img src="img/certificado-cobicet.png" width="300" height="212" alt="Certificado de publicação no V CoBICET">
+            <figcaption>Certificado do evento</figcaption>
+          </figure>
+          <div class="art-acoes">
+            <a class="btn" href="https://www.even3.com.br/anais/cobicet2024/845812-website-para-rastreamento-e-mapeamento-de-zoonoses-em-animais-domesticos-de-companhia/" aria-label="Ler o artigo do V CoBICET">Ler o artigo</a>
+            <a class="btn" href="projeto-rastrea-pets.html" aria-label="Ver o projeto Rastrea Pets">Ver o projeto</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    </section>
+
+    <!-- APRENDIZADOS -->
+    <section id="aprendizados" class="container estudo-bloco" aria-labelledby="t-apr">
+      <div class="estudo-texto">
+        <h2 id="t-apr">Aprendizados e agradecimento</h2>
+        <p class="texto">Este projeto me ensinou, na prática, como transformar um problema real em uma solução digital funcional. Desenvolvi todo o design do zero, criando um Design System próprio com foco em acessibilidade e usabilidade. A experiência ampliou minhas habilidades em trabalho em equipe, organização de fluxos, escrita científica e aplicação de métodos de pesquisa no contexto do design e tecnologia. O resultado foi um projeto que uniu impacto social e inovação, culminando em sua apresentação em evento científico e publicação de artigo acadêmico.</p>
+        <p class="texto">Agradeço imensamente aos meus colegas de grupo pela parceria, troca de ideias e dedicação em cada etapa deste projeto. Ao professor orientador, por todo o apoio técnico e incentivo à pesquisa científica, e à faculdade, por proporcionar o espaço e os recursos que tornaram este trabalho possível. Sou grata também a você que leu até aqui: cada leitura representa reconhecimento, aprendizado compartilhado e a motivação para continuar criando soluções que conectam tecnologia, design e propósito.</p>
+        <p><a class="btn" href="index.html#projetos">Voltar para projetos</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container rodape">
+      <div>
+        <p class="logo logo-grande">Jaine Beling</p>
+        <p class="direitos">Todos os direitos reservados · <span id="ano"></span></p>
+      </div>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#experiencia">Experiência</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <p><a href="mailto:jaine.beling@gmail.com">jaine.beling@gmail.com</a></p>
+        <ul class="redes">
+          <li><a href="https://www.linkedin.com/in/jaine-beling/" rel="noopener" target="_blank">LinkedIn<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.figma.com/@jmbeling" rel="noopener" target="_blank">Figma<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.behance.net/jainembeling/projects" rel="noopener" target="_blank">Behance<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.instagram.com/jm_beling/" rel="noopener" target="_blank">Instagram<span class="sr"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
